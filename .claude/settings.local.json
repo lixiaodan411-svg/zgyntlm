@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo chown:*)",
+      "Bash(cd /Users/joanna/Desktop/2026/cursor/vote-app && npm install --cache /tmp/npm-cache --legacy-peer-deps 2>&1)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(curl -s http://localhost:5173/src/App.tsx 2>&1 | head -30)",
+      "Bash(curl -s http://localhost:5173/src/index.css 2>&1 | head -30)",
+      "Bash(curl -s http://localhost:5173/src/pages/VotePage.tsx 2>&1 | grep -i \"error\\\\|Error\" | head -5)",
+      "Bash(curl -s http://localhost:5173/src/pages/VotePage.tsx 2>&1 | grep -B2 -A2 \"throw new Error\")",
+      "Bash(npx vite:*)",
+      "WebSearch",
+      "WebFetch(domain:www.pantone.com)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:www.designboom.com)",
+      "WebFetch(domain:www.creativebloq.com)",
+      "WebFetch(domain:mymodernmet.com)",
+      "Bash(npm run:*)",
+      "Bash(npm cache:*)",
+      "WebFetch(domain:www.clouarchitects.com)",
+      "Bash(timeout 5 npx tsx server/dev.ts 2>&1 || true)",
+      "Bash(curl -s http://localhost:3457/api/vote/periods 2>&1)",
+      "Bash(curl -s http://localhost:3457/api/vote/periods/current 2>&1)",
+      "Bash(sleep 3 && curl -s http://localhost:3457/api/vote/periods 2>&1)",
+      "Bash(node -e \"\nconst now = new Date\\(\\);\nconst voteEnd = new Date\\('2026-03-28T18:00'\\);\nconsole.log\\('now:', now.toISOString\\(\\)\\);\nconsole.log\\('voteEnd:', voteEnd.toISOString\\(\\)\\);\nconsole.log\\('now > voteEnd:', now > voteEnd\\);\n\")"
+    ]
+  }
+}
